@@ -1,0 +1,19 @@
+<taglib>
+   <tlib-version>1.0</tlib-version>
+   <jsp-version>2.0</jsp-version>
+   <short-name>Example TLD</short-name>
+   <uri>http://tomcat.apache.org/example-taglib</uri>
+   <description>Simple tag library</description>
+   
+   <tag>
+      <name>Hello</name>
+      <tag-class>test.HelloTag</tag-class>
+      <body-content>empty</body-content>
+ //    <body-content>sciptless</body-content>
+      
+  
+   //<attribute>
+  // <name>message</name>
+  // </attribute>
+   </tag>
+</taglib>

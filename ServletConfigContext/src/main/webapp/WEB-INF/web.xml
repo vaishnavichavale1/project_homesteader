@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="https://jakarta.ee/xml/ns/jakartaee" xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd" id="WebApp_ID" version="6.0">
+  <display-name>ServletConfigContext</display-name>
+  <welcome-file-list>
+    <welcome-file>index.html</welcome-file>
+    <welcome-file>index.jsp</welcome-file>
+    <welcome-file>index.htm</welcome-file>
+    <welcome-file>default.html</welcome-file>
+    <welcome-file>default.jsp</welcome-file>
+    <welcome-file>default.htm</welcome-file>
+  </welcome-file-list>
+  
+  <servlet>
+  		<servlet-name>Servlet1</servlet-name>
+  		<servlet-class>test.Servlet1</servlet-class>
+  		
+  		<init-param>
+  			<param-name>Driver</param-name>
+  			<param-value>com.mysql.jdbc.Driver</param-value>
+  		</init-param>
+  		
+  		<init-param>
+  			<param-name>Username</param-name>
+  			<param-value>Root</param-value>
+  		</init-param>
+  </servlet>
+  
+  <servlet>
+  	<servlet-name>Servlet2</servlet-name>
+  	<servlet-class>test.Servlet2</servlet-class>
+  </servlet>
+  
+  <context-param>
+  	<param-name>Password</param-name>
+  	<param-value>pass@123</param-value>
+  </context-param>
+  
+  <servlet-mapping>
+  	<servlet-name>Servlet1</servlet-name>
+  	<url-pattern>/Servlet1</url-pattern>
+  </servlet-mapping>
+
+  <servlet-mapping>
+  	<servlet-name>Servlet2</servlet-name>
+  	<url-pattern>/Servlet2</url-pattern>
+  </servlet-mapping>
+  
+</web-app>

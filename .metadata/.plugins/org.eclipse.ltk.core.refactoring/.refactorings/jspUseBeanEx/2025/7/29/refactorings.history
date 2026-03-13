@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Move element &apos;Calculator.java&apos; to &apos;jspUseBeanEx/src/main/java/test&apos;&#x0D;&#x0A;- Original project: &apos;jspUseBeanEx&apos;&#x0D;&#x0A;- Destination element: &apos;jspUseBeanEx/src/main/java/test&apos;&#x0D;&#x0A;- Original element: &apos;jspUseBeanEx.Calculator.java&apos;&#x0D;&#x0A;- Update references to refactored element" description="Move compilation unit" destination="/src\/main\/java&lt;test" element1="/src\/main\/java&lt;jspUseBeanEx{Calculator.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.move" patterns="*" policy="org.eclipse.jdt.ui.moveResources" qualified="false" references="true" stamp="1752635606382" units="1" version="1.0"/>
+</session>

@@ -1,0 +1,10 @@
+package test;
+import jakarta.servlet.jsp.tagext.SimpleTagSupport;
+public class HelloTag extends SimpleTagSupport {
+	
+public void doTag() throws JspException,IoException
+{
+	JspWriter out=getJspContext().getOut();
+	out.println("Custom Tag Executed Succesfully");
+}
+}
